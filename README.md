@@ -32,7 +32,7 @@ An interactive three-page Power BI dashboard for analyzing deposits, loan portfo
 
 **Filters:** Financial Year, Quarter, Month, Region, Zone, Branch Name, Product Type.
 
-![Deposits Dashboard](./Output/page_1.png)
+![Deposits Dashboard](./Outputs/page_1.png)
 
 
 ### 2. Loan Portfolio Breakdown
