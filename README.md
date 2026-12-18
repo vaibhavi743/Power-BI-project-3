@@ -53,7 +53,7 @@ An interactive three-page Power BI dashboard for analyzing deposits, loan portfo
 
 **Filters:** Financial Year, Quarter, Region, Zone, Branch Name, Loan Product.
 
-![Loan Portfolio Dashboard](./outputs/page_2.webp)
+![Loan Portfolio Dashboard](./Outputs/page_2.png)
 
 ### 3. Branch Performance
 
@@ -74,7 +74,7 @@ An interactive three-page Power BI dashboard for analyzing deposits, loan portfo
 
 **Filters:** Financial Year, Quarter, Region, Zone, City, Branch Type.
 
-![Branch Performance Dashboard](./outputs/page_3.webp)
+![Branch Performance Dashboard](./Outputs/page_3.png)
 
 ## Data Model
 
