@@ -34,6 +34,7 @@ An interactive three-page Power BI dashboard for analyzing deposits, loan portfo
 
 ![outputs/page_1.png]
 
+
 ### 2. Loan Portfolio Breakdown
 
 **KPIs**
@@ -73,7 +74,7 @@ An interactive three-page Power BI dashboard for analyzing deposits, loan portfo
 
 **Filters:** Financial Year, Quarter, Region, Zone, City, Branch Type.
 
-![outputs/page_3.webp]
+![Branch Performance Dashboard][outputs/page_3.webp]
 
 ## Data Model
 
