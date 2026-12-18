@@ -13,6 +13,10 @@ An interactive three-page Power BI dashboard for analyzing deposits, loan portfo
 | Pages | Deposits vs Target, Loan Portfolio, Branch Performance |
 | Focus | Deposits, targets, loans, EMI collections, transactions, and branch performance |
 
+## Explanation Video:
+
+https://drive.google.com/file/d/10DxFxvKEHVs_w8nrQdbmnRG3cc0eEMXi/view?usp=drive_link
+
 ## Dashboard Pages
 
 ### 1. Deposits vs Target
