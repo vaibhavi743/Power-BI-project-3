@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # HDFC Bank – Power BI Banking Analytics Dashboard
 
 An interactive three-page Power BI dashboard for analyzing deposits, loan portfolio performance, and branch-level performance.
